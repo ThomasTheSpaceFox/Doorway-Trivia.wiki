@@ -5,7 +5,7 @@ Doorway trivia is a gtkdialog-based trivia system written in bash.
        
        
         
-Info in `*.triv` files:     
+Info on `*.triv` files:     
       
 place `*.triv` files in `TRIV` directory in Doorway Trivia's  directory.      
         
