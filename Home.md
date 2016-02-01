@@ -9,7 +9,9 @@ Info on `*.triv` files:
       
 place `*.triv` files in `TRIV` directory in Doorway Trivia's  directory.      
         
-AT END OF SCRIPT PLACE COMMAND: `END` ON LAST LINE!!!!       
+**PLACE PLAIN TEXT NAME OF TRIVIA SCRIPT ON FIRST LINE!!!!**        
+**AT END OF SCRIPT PLACE COMMAND: `END` ON LAST LINE!!!!**      
+**COMMANDS MUST BEGIN ON 2nd LINE!!!!**        
          
 **QUIZ-Q**       
 start command: `QUIZ-Q`     
